@@ -62,4 +62,4 @@ I am working on having an understanding of when to use px and rem.
 
 ## Acknowledgments
 
-This is project is largely inspired after watching Madison Kanna's Frontend Mentor Order Summary Component solution on Freecodecamp. 
+This project was largely inspired after watching Madison Kanna's Frontend Mentor Order Summary Component solution on Freecodecamp. 
