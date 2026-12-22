@@ -20,6 +20,10 @@ body{
     background-color: var(--slate-300);
     font-family: 'Outfit', sans-serif;
     min-height: 100vh;
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 194a70a37203019ab695201383bccfe28133b8da
    }
 
 .container{
